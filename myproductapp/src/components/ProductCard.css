@@ -1,0 +1,17 @@
+
+.card{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    width:40%;
+    flex-direction: column;
+    border: 1px solid thistle;
+    padding:10px;
+    margin:10px;
+    border-radius: 10px;
+    justify-content: center;
+
+}
+a{
+    text-decoration:none ;
+    
+}

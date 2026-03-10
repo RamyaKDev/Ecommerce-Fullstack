@@ -1,0 +1,19 @@
+nav{
+    display: flex;
+    gap: 24px;
+    font-family: sans-serif;
+    padding: 10px;
+}
+
+.navlink{
+    gap:60px;
+    text-decoration: none;
+    padding:20px;
+}
+.navlink active{
+   color:blueviolet;
+   background-color: yellow;
+}
+.navlink :hover{
+    color:green;
+}
